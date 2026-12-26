@@ -25,10 +25,16 @@ Gömülü sistemler, elektrikli ve otonom araçlar<br>
 
 Ayrıntılar, haberler ve belgeler [sitemde](https://ahmetkasimtekfidan.github.io/#projeler).
 
+## Katkı madeni
+
+<a href="https://github.com/AhmetKasimTekfidan/AhmetKasimTekfidan/tree/main/maden"><img src="https://raw.githubusercontent.com/AhmetKasimTekfidan/AhmetKasimTekfidan/animasyon/katki-madeni.gif" width="100%" alt="The Gaca, son bir yılın katkı takvimi olan kömür damarını kazıyor; katkı yapılan günlerden altın çıkıyor, sayaç doluyor"></a>
+
+Damardaki her kutu bir gün: katkı yaptığım günler altın, gerisi kömür. The Gaca her sabah damarı baştan kazıyor. [Nasıl çalışıyor?](https://github.com/AhmetKasimTekfidan/AhmetKasimTekfidan/tree/main/maden)
+
 ## Dökümhanede
 
 <a href="https://ahmetkasimtekfidan.github.io/#iletisim"><img src="gorseller/golem.gif" width="100%" alt="Lambacı, Cüruf Golemi'ni suyla taşlaştırıp barutla yıkıyor; geriye kara elmas kalbi kalıyor"></a>
 
-Bu sahneler hazır animasyon değil: hepsi portfolyomdaki piksel oyunundan kaydedildi. Orada her piksel yanar, akar ve yıkılır. Golemi bir de sen yıkmayı dene: önce su, sonra barut.
+Bu sahneler hazır animasyon değil: hepsi portfolyomdaki piksel oyununun kendi fiziğiyle çizildi. Orada her piksel yanar, akar ve yıkılır. Golemi bir de sen yıkmayı dene: önce su, sonra barut.
 
 [**Oyna**](https://ahmetkasimtekfidan.github.io) · [**Nasıl çalışıyor?**](https://github.com/AhmetKasimTekfidan/ahmetkasimtekfidan.github.io#nasıl-çalışıyor)
