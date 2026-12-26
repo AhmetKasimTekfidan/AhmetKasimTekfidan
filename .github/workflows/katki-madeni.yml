@@ -1,0 +1,49 @@
+# Her gün katkı takvimini okur, The Gaca'ya baştan kazdırır, görüntüyü "animasyon" dalına koyar.
+name: Katkı madeni
+
+on:
+  schedule:
+    - cron: '23 3 * * *'        # her gün 03.23 UTC, Türkiye saatiyle 06.23
+  workflow_dispatch:            # Actions sekmesindeki "Run workflow" düğmesi
+  push:                         # kazının kodu değişince
+    branches: [main]
+    paths: ['maden/*.mjs', '.github/workflows/katki-madeni.yml']
+
+permissions:
+  contents: write               # yalnızca bu depoya yazar, başka izni yok
+
+concurrency:
+  group: katki-madeni
+  cancel-in-progress: true
+
+jobs:
+  kaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Profil deposunu al
+        uses: actions/checkout@v7
+
+      - name: Oyunun kodunu al
+        uses: actions/checkout@v7
+        with:
+          repository: AhmetKasimTekfidan/ahmetkasimtekfidan.github.io
+          path: oyun
+          persist-credentials: false
+
+      - name: Damarı kaz
+        run: node maden/uret.mjs cikti/katki-madeni.gif
+        env:
+          KIM: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # Dalda hep tek kayıt durur; depo her gün büyümez.
+      - name: Animasyonu yayınla
+        run: |
+          mv cikti/katki-madeni.gif .
+          git switch --orphan animasyon
+          git add katki-madeni.gif
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m "Katkı madeni, $(date -u +%F)"
+          git push --force origin animasyon
